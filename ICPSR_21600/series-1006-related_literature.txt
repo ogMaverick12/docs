@@ -1,0 +1,19 @@
+Bibliography
+National Longitudinal Study of Adolescent to Adult Health (Add Health)
+Series
+
+This bibliography includes published and unpublished works that are
+related to ICPSR series 1006. It includes works that are based on
+primary or secondary analysis of the data, or which describe or critique
+those data or the collection methodology. This list represents all items
+known to ICPSR as of 2026-10-12.
+
+If you publish a work or know of other works that are based on these data,
+please send the complete citation and name of the ICPSR series used to:
+icpsrbibliography@umich.edu
+
+
+1. Papp, Jordan; Mueller-Smith, Michael; Kearns, Megan C.; Peterson, Cora,
+"Inventory of U.S. public data sources to measure the socioeconomic impact
+of experiencing interpersonal violence." AJPM Focus. 2023, 102, (2), 496 -
+516. DOI: 10.1016/j.focus.2023.100114
